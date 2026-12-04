@@ -75,7 +75,7 @@ final class HeyManServiceProvider extends ServiceProvider
 
     private function disableIfIsSeeding()
     {
-        if (isset(\Request::server('argv')[1]) && \Request::server('argv')[1] == 'db:seed') {
+        if ($this->app->runningInConsole() && isset(\Request::server('argv')[1]) && \Request::server('argv')[1] == 'db:seed') {
             HeyMan::turnOff()->eloquentChecks();
         }
     }

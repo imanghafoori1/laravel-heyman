@@ -40,6 +40,6 @@ class RouteUrlSituationProvider implements ForgettableSituation
 
     public static function getForgetArgs($method, $args)
     {
-        return  $args = [RouteEventListener::class, resolve(RouteUrlsNormalizer::class)->normalize('get', $args)];
+        return [RouteEventListener::class, resolve(RouteUrlsNormalizer::class)->normalize('get', $args)];
     }
 }

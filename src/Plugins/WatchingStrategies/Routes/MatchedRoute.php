@@ -43,7 +43,7 @@ class MatchedRoute
         $matchedRoute = [
             $route->getName(),
             $route->getActionName(),
-            app('request')->method().$route->uri,
+            $this->getMethod().$route->uri,
         ];
 
         return array_filter($matchedRoute);
@@ -77,5 +77,12 @@ class MatchedRoute
         resolve('heyman.debugger')->addMessage('HeyMan Rule Matched in file: ');
         resolve('heyman.debugger')->addMessage($debug[0].' on line: '.$debug[1]);
         resolve('heyman.debugger')->addMessage($debug[2]);
+    }
+
+    private function getMethod()
+    {
+        $method = app('request')->method();
+
+        return strtolower($method) === 'head' ? 'GET' : $method;
     }
 }

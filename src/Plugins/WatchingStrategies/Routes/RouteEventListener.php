@@ -11,7 +11,7 @@ final class RouteEventListener implements HeymanSentinel
     public function startWatching($chainData)
     {
         MatchedRoute::$chainData = $chainData;
-        Route::matched(function (RouteMatched $eventObj) {
+        Route::matched(static function (RouteMatched $eventObj) {
             $eventObj->route->middleware(MatchedRoute::class);
         });
     }
