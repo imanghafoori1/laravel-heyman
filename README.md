@@ -540,7 +540,7 @@ As always if you found this package useful and you want to encourage us to maint
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=imanghafoori1/laravel-heyman&type=Date)](https://star-history.com/#imanghafoori1/laravel-heyman&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=imanghafoori1/laravel-heyman&type=Date)](https://star-history.dera.page/#imanghafoori1/laravel-heyman&Date)
 
 
 ## More from the author:
